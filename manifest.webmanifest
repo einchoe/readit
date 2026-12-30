@@ -1,0 +1,16 @@
+{
+  "name": "원서 읽기 도우미 · 사건의 기록",
+  "short_name": "사건의 기록",
+  "description": "영어 원서를 읽다가 흐름이 끊기지 않게 돕는 읽기 도우미",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#17130f",
+  "theme_color": "#17130f",
+  "lang": "ko",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
